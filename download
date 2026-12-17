@@ -1,0 +1,25 @@
+# 大文件 / 运行时产物
+_工作区/
+皮肤包/
+预览/
+分享包/
+分享包.zip
+换皮肤_分享包.zip
+
+# 编译产物
+*.exe
+*.zip
+*.spec
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# 工程 / 素材
+*.pak
+*.ucas
+*.utoc
+*.mp4
+*.dds
